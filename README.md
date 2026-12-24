@@ -4,7 +4,7 @@
 
 https://github.com/user-attachments/assets/36c5377b-2971-4cb5-a4ad-19ffc60367e4
 
-🔗 [Live Demo](https://melonmuse.github.io/Restaurant_Website/)
+🔗 [Live Demo](https://abeer-abushiekah.github.io/Restaurant_Website/)
 
 
 ## Overview
@@ -29,7 +29,7 @@ Many small restaurants rely only on social media, so customers can't easily find
 HTML · CSS · JavaScript · GitHub Pages
 
 ## Getting Started
-No installation needed. Open the **[live demo](https://melonmuse.github.io/Restaurant_Website/)** in an up-to-date browser.
+No installation needed. Open the **[live demo](https://abeer-abushiekah.github.io/Restaurant_Website/)** in an up-to-date browser.
 
 To run it locally, clone the repository and open `index.html`:
 ```bash
