@@ -33,7 +33,7 @@ No installation needed. Open the **[live demo](https://abeer-abushiekah.github.i
 
 To run it locally, clone the repository and open `index.html`:
 ```bash
-git clone https://github.com/melonmuse/Restaurant_Website.git
+git clone https://github.com/abeer-abushiekah/Restaurant_Website.git
 ```
 
 ## Testing
